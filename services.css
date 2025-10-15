@@ -1,0 +1,562 @@
+/* 1st section */
+/* Services Hero Section */
+.services-hero {
+  background: var(--primary-color); /* dark blue */
+  color: var(--text-light);
+  padding: 40px 20px;
+}
+
+.services-hero .container {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  
+}
+
+/* Left Text */
+.services-text {
+  flex: 1;
+  max-width: 50%;
+}
+.services-text h2 {
+  font-family: Cambria, serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.services-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.services-text .btn-green {
+  background: #28a745;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+  width: fit-content;
+}
+.services-text .btn-green:hover {
+  background: #218838;
+}
+
+/* Right Image */
+.services-image {
+  flex: 1;
+  max-width: 50%;
+}
+.services-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  height: 350px;
+  width: 550px;
+}
+
+.services-image {
+  transition: transform 0.3s ease;
+}
+
+.services-image:hover{
+  transform: scale(1.05); /* zoom-in hover effect */
+}
+
+
+/* ======================================================
+   RESPONSIVENESS FOR SERVICES HERO SECTION
+   ====================================================== */
+
+/* ✅ Large tablets & small laptops (≤ 1024px) */
+@media (max-width: 1024px) {
+  .services-hero .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .services-text {
+    max-width: 100%;
+  }
+
+  .services-text h2 {
+    font-size: 26px;
+  }
+
+  .services-text p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .services-text .btn-green {
+    margin: 0 auto; /* center the button */
+    display: inline-block;
+  }
+
+  .services-image {
+    max-width: 80%;
+  }
+
+  .services-image img {
+    height: auto;
+    width: 100%;
+  }
+}
+
+/* ✅ Tablets (≤ 768px) */
+@media (max-width: 768px) {
+  .services-hero {
+    padding: 30px 15px;
+  }
+
+  .services-text h2 {
+    font-size: 24px;
+  }
+
+  .services-text p {
+    font-size: 14px;
+  }
+
+  .services-text .btn-green {
+    padding: 10px 22px;
+    font-size: 0.95rem;
+  }
+
+  .services-image {
+    max-width: 100%;
+  }
+
+  .services-image img {
+    border-radius: 10px;
+    height: auto;
+  }
+}
+
+/* ✅ Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .services-hero {
+    padding: 25px 10px;
+  }
+
+  .services-text h2 {
+    font-size: 22px;
+  }
+
+  .services-text p {
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .services-text .btn-green {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .services-image {
+    max-width: 100%;
+  }
+
+  .services-image img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ✅ Extra small screens (≤ 360px–250px) */
+@media (max-width: 360px) {
+  .services-hero {
+    padding: 20px 8px;
+  }
+
+  .services-text h2 {
+    font-size: 18px;
+  }
+
+  .services-text p {
+    font-size: 12.5px;
+  }
+
+  .services-text .btn-green {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+
+  .services-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 250px) {
+  .services-hero {
+    padding: 15px 5px;
+  }
+
+  .services-text h2 {
+    font-size: 16px;
+  }
+
+  .services-text p {
+    font-size: 12px;
+  }
+
+  .services-text .btn-green {
+    padding: 6px 15px;
+    font-size: 0.8rem;
+  }
+
+  .services-image img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
+/* ✅ Fix for range between 1100px and 1024px */
+@media (max-width: 1100px) and (min-width: 1024px) {
+  .services-hero .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .services-image {
+    max-width: 80%;
+  }
+
+  .services-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain; /* ✅ prevents any part from cropping */
+  }
+}
+
+
+
+
+
+
+
+/* 2nd section */
+
+/* Section background */
+.services-list {
+  background: #e8ebf9;          /* light bluish like reference */
+  padding: 40px 20px 70px;
+  
+}
+
+/* 1300px container utility */
+.container-1300 { max-width: 1300px; margin: 0 auto; }
+
+/* Card */
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 50/50 */
+  align-items: center;
+  gap: 150px;
+  padding: 40px 100px;
+  margin: 22px 0;
+  margin-bottom: 80px;
+}
+
+/* Left content */
+.service-card__content h3 {
+  font-family: Cambria, serif;
+  color: var(--primary-color);
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+.service-card__content p {
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+/* Button (reuses your green style) */
+.service-card .btn-green {
+  display: inline-block;
+  background: #28a745;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .25s;
+  width: fit-content;
+}
+.service-card .btn-green:hover { background: #218838; }
+
+/* Image styling */
+.service-card__image img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;   /* keeps image visible */
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.service-card__image{
+  transition: transform 0.3s ease;
+}
+
+.service-card__image:hover{
+   transform: scale(1.05); /* zoom-in hover effect */
+}
+
+
+/* Zig-zag */
+.service-card.reverse {
+  grid-template-columns: 1fr 1fr;
+}
+.service-card.reverse .service-card__content {
+  order: 2; /* push text to right */
+}
+.service-card.reverse .service-card__image {
+  order: 1; /* push image to left */
+}
+
+
+/* ======================================================
+   RESPONSIVENESS FOR SERVICES-LIST SECTION
+   ====================================================== */
+
+/* ✅ Large tablets & small laptops (≤ 1200px) */
+@media (max-width: 1200px) {
+  .service-card,
+  .service-card.reverse {
+    gap: 80px;
+    padding: 40px 60px;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 19px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 15px;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    max-height: 350px;
+  }
+}
+
+/* ✅ Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .service-card,
+  .service-card.reverse {
+    grid-template-columns: 1fr; /* stack vertically */
+    text-align: center;
+    gap: 40px;
+    padding: 35px 40px;
+  }
+
+  /* make both versions stack same order (image first, text second) */
+  .service-card__content,
+  .service-card.reverse .service-card__content {
+    order: 2;
+  }
+
+  .service-card__image,
+  .service-card.reverse .service-card__image {
+    order: 1;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 20px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .service-card .btn-green,
+  .service-card.reverse .btn-green {
+    margin: 0 auto;
+  }
+}
+
+/* ✅ Mid tablets & large phones (≤ 768px) */
+@media (max-width: 768px) {
+  .services-list {
+    padding: 30px 15px 50px;
+  }
+
+  .service-card,
+  .service-card.reverse {
+    padding: 30px 25px;
+    gap: 30px;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 18px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 14px;
+  }
+
+  .service-card .btn-green,
+  .service-card.reverse .btn-green {
+    padding: 9px 16px;
+    font-size: 0.95rem;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    border-radius: 8px;
+    max-height: 320px;
+  }
+}
+
+/* ✅ Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .services-list {
+    padding: 25px 10px 40px;
+  }
+
+  .service-card,
+  .service-card.reverse {
+    padding: 25px 15px;
+    gap: 25px;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 17px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .service-card .btn-green,
+  .service-card.reverse .btn-green {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    max-height: 250px;
+    width: 100%;
+  }
+}
+
+/* ✅ Extra small devices (≤ 360px) */
+@media (max-width: 360px) {
+  .service-card,
+  .service-card.reverse {
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 16px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 12.5px;
+  }
+
+  .service-card .btn-green,
+  .service-card.reverse .btn-green {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    max-height: 220px;
+  }
+}
+
+/* ✅ Ultra small screens (≤ 250px) */
+@media (max-width: 250px) {
+  .service-card,
+  .service-card.reverse {
+    padding: 15px 8px;
+    gap: 15px;
+  }
+
+  .service-card__content h3,
+  .service-card.reverse .service-card__content h3 {
+    font-size: 14px;
+  }
+
+  .service-card__content p,
+  .service-card.reverse .service-card__content p {
+    font-size: 12px;
+  }
+
+  .service-card .btn-green,
+  .service-card.reverse .btn-green {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .service-card__image img,
+  .service-card.reverse .service-card__image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

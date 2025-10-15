@@ -1,0 +1,252 @@
+/* Hero Section */
+.hero-section {
+  background: no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.hero-section h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.hero-section p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 25px auto;
+  line-height: 1.6;
+}
+
+
+.hero-section .highlight {
+  color: #047a38; /* or any color you prefer */
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .video-box iframe {
+    height: 300px;
+  }
+}
+
+
+
+
+
+/* Admissions Section */
+.admissions-section {
+  padding: 80px 30px;
+  background: #fff;
+}
+
+.admissions-section .container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.admissions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* Left Text */
+.admissions-text h2 {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0a1a5c;
+  line-height: 1.3;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.admissions-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.admissions-text .btn {
+  display: inline-block;
+  background: #047a38;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.admissions-text .btn:hover {
+  background: #035a2b;
+}
+
+/* Right Image */
+.admissions-image {
+  position: relative;
+  display: inline-block;
+}
+
+.admissions-image img {
+  width: 70%;
+  height: 500px;
+  margin-left: 80px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Stat Boxes */
+.stat-box {
+  position: absolute;
+  padding: 14px 22px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.stat-box p {
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+/* Top Right Box */
+.stat-box.top-right {
+  top: 15px;
+  right: 15px;
+  background: #0a1a5c; /* navy blue */
+}
+
+/* Bottom Left Box */
+.stat-box.bottom-left {
+  bottom: 15px;
+  left: 15px;
+  background: #047a38; /* green */
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admissions-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .admissions-image {
+    margin-top: 30px;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* Features Section */
+.features-section {
+  padding: 30px 30px;
+  background: #fff;
+  text-align: center;
+}
+
+.features-section .container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.features-section h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #0a1a5c;
+  line-height: 1.4;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+/* Feature Card */
+.feature-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.feature-card img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.feature-card p {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0a1a5c;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
+
+/* Hover Effect */
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

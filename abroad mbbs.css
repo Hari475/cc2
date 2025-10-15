@@ -1,0 +1,382 @@
+/* Hero Section */
+.hero-section {
+  background: no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.hero-section h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.hero-section p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 25px auto;
+  line-height: 1.6;
+}
+
+
+.hero-section .highlight {
+  color: #047a38; /* or any color you prefer */
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .video-box iframe {
+    height: 300px;
+  }
+}
+
+/* First section End*//* First section End*//* First section End*//* First section End*//* First section End*//* First section End*//* First section End*/
+
+
+
+
+
+/* second section *//* second section *//* second section *//* second section *//* second section *//* second section *//* second section */
+
+/* Container setup */
+.countries-section {
+  background-color: #fdfdfd; /* dark navy background */
+  color: #fff;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1300px;
+}
+
+/* Title */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0e0433;
+  text-align: left;
+  margin-bottom: 30px;
+  color: #0e0433;
+}
+
+/* Countries Grid */
+.countries-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Each Country Card */
+.country-card {
+  background-color: #15094d;
+  border-radius: 12px;
+  width: 30%;
+  max-width: 380px;
+  text-align: center;
+  padding: 60px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.country-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Circle flag */
+.flag-circle {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background-color: #0e0433; /* background behind image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 0px; /* 👈 adds space between image & circle border */
+}
+
+.flag-circle img {
+  width: 150%;
+  height: 180%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Country name */
+.country-name {
+  font-size: 18px;
+  color: #fff;
+  margin-top: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .countries-grid {
+    justify-content: center;
+  }
+  .country-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .country-card {
+    width: 100%;
+  }
+}
+
+/* Second section End*//* Second section End*//* Second section End*//* Second section End*//* Second section End*//* Second section End*/
+
+
+
+
+
+
+
+
+
+/* Third section *//* Third section *//* Third section *//* Third section *//* Third section *//* Third section *//* Third section */
+/* Full section */
+.features-section {
+  background-color: #e9edfc; /* light blue background like image */
+  width: 100%;
+  padding: 40px 20px;
+}
+
+/* Container centered to 1300px */
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Flex columns */
+.features-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Each column (50%) */
+.features-left, .features-right {
+  width: 48%;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0e0433;
+  margin-bottom: 50px;
+}
+
+/* Feature list */
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+}
+
+.feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  color: #0e0433;
+  margin-bottom: 40px;
+}
+
+/* Circle background for icons */
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #0e0433; /* deep blue */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  
+}
+
+.icon-circle img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+
+.icon-circle {
+  transition: transform 0.4s ease;  /* smooth animation */
+}
+
+.icon-circle:hover {
+  transform: scale(1.1);  /* zoom in */
+}
+
+
+
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .features-left, .features-right {
+    width: 100%;
+  }
+}
+/* Third section End*//* Third section End*//* Third section End*//* Third section End*//* Third section End*//* Third section End*/
+
+
+
+
+
+
+
+
+
+/* Fourth section *//* Fourth section *//* Fourth section *//* Fourth section *//* Fourth section *//* Fourth section *//* Fourth section *//* Fourth section */
+
+/* Section styling */
+.country-section {
+  background-color: #fff;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Title and description */
+.country-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0e0433;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.country-desc {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 50px;
+}
+
+/* University blocks */
+.university-block {
+  margin-bottom: 80px;
+}
+
+.university-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0e0433;
+  margin-bottom: 25px;
+}
+
+/* Split layout */
+.university-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Image side */
+.university-image {
+  width: 48%;
+}
+
+.university-image img {
+  width: 100%;
+  border-radius: 12px;
+  background-color: #f2f2f2;
+  object-fit: cover;
+}
+
+/* Text side */
+.university-text {
+  width: 48%;
+}
+
+.university-text p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Why Choose heading */
+.why-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0e0433;
+  margin-bottom: 20px;
+}
+
+/* Bullet list with icons */
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.why-list li {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #0e0433;
+  margin-bottom: 12px;
+}
+
+.why-list li img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .university-content {
+    flex-direction: column;
+  }
+
+  .university-image,
+  .university-text {
+    width: 100%;
+  }
+}
+
+/* Fourth section End*//* Fourth section End*//* Fourth section End*//* Fourth section End*//* Fourth section End*//* Fourth section End*/
+
+
+
+
+
+
+
+/* Fifth section *//* Fifth section *//* Fifth section *//* Fifth section *//* Fifth section *//* Fifth section *//* Fifth section *//* Fifth section */
+
+
+.alt-section {
+  background-color: #e9edfc; /* light blue background for entire section */
+  padding: 40px 20px;
+}
+
+/* Fifth section End*/ /* Fifth section End*//* Fifth section End*//* Fifth section End*//* Fifth section End*//* Fifth section End*//* Fifth section End*/
